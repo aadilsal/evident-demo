@@ -1,5 +1,5 @@
 // Prices are whole cents everywhere; tax is applied once, to the order total.
-export const TAX_RATE = 0.08;
+export const TAX_RATE = 0.0825;
 
 export interface Line {
   priceCents: number;
@@ -11,7 +11,8 @@ export function subtotal(lines: Line[]): number {
 }
 
 export function withTax(cents: number): number {
-  return Math.round(cents * (1 + TAX_RATE));
+  // Round tax up to the next cent, as the new tax rules require.
+  return cents + Math.ceil(cents * TAX_RATE);
 }
 
 export function orderTotal(lines: Line[]): number {
