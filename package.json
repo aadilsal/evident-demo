@@ -1,0 +1,21 @@
+{
+  "name": "evident-demo-bookshop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Express + Prisma bookshop used to show what Evident Change Impact posts on a pull request.",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "prisma": "^5.22.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
