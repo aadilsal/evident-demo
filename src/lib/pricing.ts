@@ -7,12 +7,11 @@ export interface Line {
 }
 
 export function subtotal(lines: Line[]): number {
-  // load test 09, second push
   return lines.reduce((sum, line) => sum + line.priceCents * line.quantity, 0);
 }
 
 export function withTax(cents: number): number {
-  return Math.round(cents * (1 + TAX_RATE));
+  return Math.ceil(cents * (1 + TAX_RATE));
 }
 
 export function orderTotal(lines: Line[]): number {
