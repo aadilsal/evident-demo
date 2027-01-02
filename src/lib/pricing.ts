@@ -7,6 +7,7 @@ export interface Line {
 }
 
 export function subtotal(lines: Line[]): number {
+  // load test 04, first push
   return lines.reduce((sum, line) => sum + line.priceCents * line.quantity, 0);
 }
 
